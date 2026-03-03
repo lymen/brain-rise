@@ -1,1 +1,1 @@
-For ADVANCED purposes only 😅
+For "ADVANCED" use only 😅
